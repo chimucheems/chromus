@@ -1,0 +1,53 @@
+:root {
+    /* Colores */
+    --surface: #ffffff;
+    --ink: #111111;
+    --ink-hover: #2e2e2e;
+    --text-secondary: #5c5c57;
+    --label: #6b6b66;
+    --border: #d6d5d0;
+    --border-field: #8f8e89;
+    --divider: #ecebe7;
+    --hover: #f1f0ec;
+    --error: #a3281a;
+    --focus: var(--ink);
+  
+    /* Umbrales, menú y pie */
+    --threshold: #0b0b0b;
+    --threshold-ink: #f2f2ee;
+    --threshold-muted: #c9c9c4;
+    --threshold-label: #8a8a85;
+    --light: #ffffff;
+
+      /* Tipografías */
+  --font-logo: "Instrument Serif", Georgia, serif;
+  --font-serif: Newsreader, Georgia, serif;
+  --font-sans: Geist, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  /* Espacios */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-18: 72px;
+  --space-24: 96px;
+
+  /* Formas y medidas */
+  --radius-none: 0px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --control-sm: 32px;
+  --control-md: 40px;
+  --control-lg: 48px;
+  --touch-min: 44px; /* tamaño mínimo para tocar con el dedo */
+  --content-max: 520px;
+  --border-hairline: 1px;
+  --border-signage: 1.25px;
+  --border-focus: 2px;
+}
+@import "./styles/variables.css";
