@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..800&family=Geist:wght@400;500&family=Geist+Mono&display=swap");
+body {
+  margin: 0; /* saca el margen del navegador */
+}
+
+.vestibulo {
+  padding: 24px; /* aire alrededor */
+}
+.logo {
+  margin: 0;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 1;
+}
+.logo i {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 450;
+}
+.bajada {
+  margin: 10px 0 0;
+  font-family: Geist, system-ui, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.16em; /* espacio entre letras */
+  color: #6b6b66;
+}
