@@ -9,6 +9,12 @@ body {
 .vestibulo {
   padding: var(--space-6); /* aire alrededor */
 }
+
+.marca {
+  display: inline-flex; /* mide lo mismo que el nombre */
+  flex-direction: column; /* uno debajo del otro */
+}
+
 .logo {
   margin: 0;
   font-family: var(--font-logo);
@@ -20,10 +26,12 @@ body {
   font-family: var(--font-serif);
   font-weight: 450;
 }
+
 .bajada {
+  display: flex;
+  justify-content: space-between; /* reparte las letras a lo ancho */
   margin: 10px 0 0;
   font-family: var(--font-sans);
   font-size: 11px;
-  letter-spacing: 0.16em; /* espacio entre letras */
   color: var(--label);
 }
